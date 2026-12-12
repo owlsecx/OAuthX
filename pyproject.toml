@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oauthx"
-version = "1.0.1"
+version = "1.0"
 description = "Offline OAuth 2.0 / OpenID Connect client & provider configuration auditor"
 readme = "README.md"
 requires-python = ">=3.8"
